@@ -1,0 +1,16 @@
+import SwiftUI
+import Shared
+
+@main
+struct iOSApp: App {
+
+    init() {
+        KoinInitIosKt.doInitKoinIos()
+    }
+
+    var body: some Scene {
+        WindowGroup {
+            AppNavigation()
+        }
+    }
+}
